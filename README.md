@@ -1,4 +1,4 @@
-![Jyotirmay Ray — independent software engineer and founder of UniteElements. Desktop, full-stack, WordPress and WooCommerce engineering.](assets/hero.png)
+![Jyotirmay Ray — independent software engineer and founder of UniteElements. Desktop, full-stack, WordPress and WooCommerce engineering.](hero.png)
 
 **[Personal website](https://jyotirmayray.in/) · [UniteElements](https://uniteelements.com/) · [LinkedIn](https://www.linkedin.com/in/jyotirmayray/)**
 
@@ -10,7 +10,7 @@ I am the founder of [UniteElements](https://github.com/UniteElements), an indepe
 
 ## Selected work
 
-[![WarrantyDesk — warranty management, claims and supplier credit reconciliation. In development.](assets/warrantydesk.png)](https://github.com/UniteElements/WarrantyDesk-Showcase)
+[![WarrantyDesk — warranty management, claims and supplier credit reconciliation. In development.](warrantydesk.png)](https://github.com/UniteElements/WarrantyDesk-Showcase)
 
 **[WarrantyDesk — explore the project](https://github.com/UniteElements/WarrantyDesk-Showcase)**  
 A local-first desktop application for warranty records, claim tracking and supplier credit reconciliation. Currently in development.
