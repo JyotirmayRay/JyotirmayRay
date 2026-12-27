@@ -1,0 +1,6 @@
+1. Open https://github.com/JyotirmayRay/JyotirmayRay and confirm you are on the public profile README repository, not a commercial source repository.
+2. Extract this ZIP. In the repository, choose Add file > Upload files. Drag the assets folder (containing two PNGs and editable SVGs) into the upload area. Confirm the paths are assets/hero.png and assets/warrantydesk.png, then commit.
+3. Edit the repository's existing README.md (pencil icon). Replace all content with the supplied README.md. Preview, then commit.
+4. Visit https://github.com/JyotirmayRay signed out or in a private window. Check mobile and desktop rendering.
+5. The SVGs are editable source files, while PNGs are the actual displayed images. No remote badge or banner services are needed.
+6. Review project links and public descriptions before publishing. Do not expose proprietary code or private data.
